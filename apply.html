@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Apply</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 class="center">Apply for Job</h2>
+
+<form class="form" onsubmit="return submitForm()">
+  <input type="text" placeholder="Full Name" required>
+  <input type="email" placeholder="Email" required>
+  <input type="file" required>
+  <button type="submit">Submit</button>
+</form>
+
+<script>
+function submitForm() {
+  alert("Application Submitted Successfully!");
+  window.location.href = "index.html";
+  return false;
+}
+</script>
+
+</body>
+</html>
